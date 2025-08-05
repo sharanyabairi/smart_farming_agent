@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Farming Agent - Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 720px; margin: auto; }
+    #chat { border: 1px solid #ddd; padding: 10px; height: 400px; overflow-y: auto; }
+    .user { text-align: right; color: white; background: #2b7cff; padding: 8px; margin: 6px; border-radius: 8px; display:inline-block; }
+    .bot { text-align: left; background: #f1f1f1; padding: 8px; margin: 6px; border-radius: 8px; display:inline-block; }
+    #inputRow { margin-top: 10px; display:flex; gap:8px; }
+    input[type="text"] { flex: 1; padding:8px; border-radius:6px; border:1px solid #ccc; }
+    button { padding:8px 12px; border-radius:6px; border: none; background:#2b7cff; color:white; cursor:pointer;}
+  </style>
+</head>
+<body>
+  <h2>Smart Farming Agent (Demo)</h2>
+  <div id="chat"></div>
+  <div id="inputRow">
+    <input id="region" placeholder="Region (e.g., Nizamabad, Telangana)" />
+    <input id="message" type="text" placeholder="Ask a question (e.g., What crop should I plant?)" />
+    <button id="sendBtn">Send</button>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
